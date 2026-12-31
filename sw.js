@@ -1,5 +1,5 @@
 // 한 번 연 뒤에는 인터넷이 끊겨도 열리게 한다. 인터넷이 되면 늘 새 화면을 먼저 받는다.
-const C="bag-2";
+const C="bag-3";
 self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(["./","manifest.json","icon.png"])))});
 self.addEventListener("activate",e=>e.waitUntil(clients.claim()));
 self.addEventListener("fetch",e=>{if(e.request.method!=="GET"||/script\.google/.test(e.request.url))return;

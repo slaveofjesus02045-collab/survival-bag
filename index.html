@@ -1,47 +1,47 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
-<title>4인 가족 3일 생존가방</title>
-<meta name="description" content="전기와 인터넷이 끊긴 72시간, 4인 가족 준비물 41가지. 챙긴 것을 누르면 가방이 차오릅니다.">
-<meta property="og:type" content="website"><meta property="og:title" content="4인 가족 3일 생존가방">
-<meta property="og:description" content="전기와 인터넷이 끊긴 72시간, 4인 가족 준비물 41가지 체크리스트">
+<title>우리 가족 3일 든든가방</title>
+<meta name="description" content="미리 조금씩 챙겨 두면 마음이 놓이는 4인 가족 준비물 41가지. 챙긴 것을 누르면 가방이 채워집니다.">
+<meta property="og:type" content="website"><meta property="og:title" content="우리 가족 3일 든든가방">
+<meta property="og:description" content="미리 챙겨 두면 마음이 놓이는 4인 가족 준비물 체크리스트">
 <meta property="og:url" content="https://slaveofjesus02045-collab.github.io/survival-bag/"><meta property="og:image" content="https://slaveofjesus02045-collab.github.io/survival-bag/og.png">
-<meta name="theme-color" content="#12463a"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#d6eefa"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#10201b);--ink:light-dark(#14231d,#eef4ef);--soft:light-dark(#54645c,#a9bbb1);--line:light-dark(#d3dbd5,#30463d);--hero:light-dark(#ff6a1a,#c9480a);--hi:light-dark(#14231d,#fff);--green:light-dark(#12463a,#0b3329);--act:light-dark(#b93c00,#ff9a5c);--on:light-dark(#fff,#10201b);--tint:light-dark(#fff0e6,#1b3129)}
+:root{color-scheme:light dark;--bg:light-dark(#fffdf8,#1f2530);--ink:light-dark(#35394a,#f4f0e6);--soft:light-dark(#646a7c,#b4bac8);--line:light-dark(#e9e4d8,#39414f);--hero:light-dark(#d6eefa,#2b4257);--hi:light-dark(#35394a,#f4f0e6);--act:light-dark(#bf4a33,#ffab98);--on:light-dark(#fff,#1f2530);--tint:light-dark(#fff3d2,#2a303c);--bagc:light-dark(#ffdcd2,#5a3a38);--homec:light-dark(#d3e8f8,#2c435c);--leaf:light-dark(#e4f3dc,#27382f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans KR","Apple SD Gothic Neo",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Noto Sans KR","Apple SD Gothic Neo",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
 .w{max-width:1120px;margin:auto;padding-inline:max(5vw,16px)}
-h1,h2{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h1,h2{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
 h1{font-size:clamp(38px,8vw,60px)}h2{font-size:clamp(26px,5vw,36px)}p{margin:0}
 button,input,select{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid var(--act);outline-offset:2px}
-#sv{display:flex;align-items:center;justify-content:center;gap:10px;min-height:40px;padding:6px 16px;background:var(--green);color:#fff;font-size:15px;text-align:center}
-#sv[data-s=off]{background:#a81414}#rt{display:none;min-height:36px;border:1px solid #fff;background:none;border-radius:6px;padding:0 12px;flex:none}#sv[data-s=off] #rt{display:block}
-header{background:var(--hero);color:var(--hi)}
-header .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:12px 40px;align-items:center;padding-block:30px 0}
+#sv{display:flex;align-items:center;justify-content:center;gap:10px;min-height:40px;padding:6px 16px;background:var(--leaf);color:var(--ink);font-size:15px;text-align:center}
+#sv[data-s=off]{background:var(--bagc)}#rt{display:none;min-height:36px;border:1px solid #fff;background:none;border-radius:6px;padding:0 12px;flex:none}#sv[data-s=off] #rt{display:block}
+header{overflow:hidden;background:var(--hero);color:var(--hi)}
+header .w>div{position:relative;z-index:1}header .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:12px 40px;align-items:center;padding-block:30px 0}
 header p{margin-top:14px;font-weight:500;max-width:30em}
-.big{display:flex;align-items:baseline;gap:12px;margin-top:20px;flex-wrap:wrap}.big b{font:400 clamp(52px,11vw,84px)/1 "Black Han Sans",sans-serif}.big span{font-weight:700}
-header svg{display:block;width:100%;height:auto}svg text{font-family:"Noto Sans KR",sans-serif;font-weight:800}
+.big{display:flex;align-items:baseline;gap:12px;margin-top:20px;flex-wrap:wrap}.big b{font:400 clamp(52px,11vw,84px)/1 Jua,sans-serif}.big span{font-weight:700}
+header svg{overflow:visible;display:block;width:100%;height:auto}svg text{font-family:"Noto Sans KR",sans-serif;font-weight:800}
 svg a:focus-visible{outline-offset:-3px}
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav .w{display:flex;gap:8px;padding-block:9px;align-items:center;flex-wrap:wrap}
-nav button,.b{min-height:44px;padding:0 15px;border:2px solid var(--ink);border-radius:8px;background:none;font-weight:700}
-nav button[aria-pressed=true],.b.m{background:var(--ink);color:var(--bg)}
+nav button,.b{min-height:44px;padding:0 15px;border:1.5px solid var(--line);border-radius:22px;background:none;font-weight:700}
+nav button[aria-pressed=true],.b.m{background:var(--act);border-color:var(--act);color:var(--on)}
 .seg+.seg{margin-left:auto}@media(max-width:760px){.seg+.seg{margin:0}}
-.zone{padding-bottom:20px}.zone[hidden]{display:none}.zh{background:var(--hero);color:var(--hi);padding-block:22px}.home .zh{background:light-dark(#8a5a34,#6b4425);color:#fff}
-.zh .w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline}.zh b{font:400 28px/1 "Black Han Sans",sans-serif}.zh p{grid-column:1/-1;max-width:42em;font-weight:500}
+.zone{padding-bottom:20px}.zone[hidden]{display:none}.zh{background:var(--bagc);padding-block:22px}.home .zh{background:var(--homec)}
+.zh .w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline}.zh b{font:400 28px/1 Jua,sans-serif}.zh p{grid-column:1/-1;max-width:42em;font-weight:500}
 .st{display:inline-block;min-height:44px;margin:-10px 0 -10px 2px;padding:0 8px;border:0;background:none;font-size:16px;letter-spacing:1px;color:var(--soft);vertical-align:baseline}.st.s3{color:var(--act)}
 .seg{display:flex;gap:6px}
 .cols{columns:2;column-gap:44px;margin-top:22px}
 section.g{break-inside:avoid;padding-bottom:30px}
-.g h3{display:flex;gap:10px;align-items:baseline;margin:0;padding-bottom:8px;border-bottom:3px solid var(--ink);font-size:20px;line-height:1.3}
+.g h3{display:flex;gap:10px;align-items:baseline;margin:0;padding-bottom:8px;border-bottom:2px solid var(--line);font-size:21px;font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.3}
 .g h3 span{font-size:15px;color:var(--soft);flex:none;margin-left:auto}.g.full h3{border-color:var(--act)}.g.full h3 span{color:var(--act)}
 .i{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:2px 12px;position:relative;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer;align-items:start}
-.i input{appearance:none;width:28px;height:28px;margin:0;border:2px solid var(--ink);border-radius:7px;background:var(--bg);cursor:pointer;display:grid;place-items:center}
+.i input{appearance:none;width:28px;height:28px;margin:0;border:2px solid var(--soft);border-radius:9px;background:var(--bg);cursor:pointer;display:grid;place-items:center}
 .i input:checked{background:var(--act);border-color:var(--act)}
 .i input:checked::after{content:"";width:8px;height:14px;border:solid var(--on);border-width:0 3.5px 3.5px 0;transform:translateY(-2px) rotate(45deg)}
 .n{font-weight:700;line-height:1.45}.q{font-weight:700;color:var(--act);text-align:right;line-height:1.45;max-width:8.5em}
@@ -49,44 +49,51 @@ section.g{break-inside:avoid;padding-bottom:30px}
 .i:has(:checked) .n{text-decoration:line-through;text-decoration-thickness:2px;color:var(--soft)}
 .del{min-height:44px;margin:-6px -8px -10px 0;padding:0 8px;border:0;background:none;color:var(--soft);font-size:15px;font-weight:500;text-decoration:underline;flex:none}
 .foot{grid-column:2/-1;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.plus{width:100%;min-height:48px;margin-top:12px;border:2px dashed var(--soft);border-radius:8px;background:none;font-weight:700}
+.plus{width:100%;min-height:48px;margin-top:12px;border:2px dashed var(--line);border-radius:16px;background:none;font-weight:700}
 .new{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:8px;margin:12px 0 0}.new .b{padding:0 8px}.new select{grid-column:1}.new #aq,.new input:first-child:nth-last-child(4){grid-column:1/-1}
 .zone [id^=n]>*{max-width:520px;margin-bottom:24px}
+.why{padding-block:40px 34px}.why>.w>p{margin-top:10px;max-width:42em}.why ul{list-style:none;margin:20px 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}.why li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:4px 16px;padding:18px;border-radius:20px;background:var(--tint)}.why li:nth-child(2){background:var(--homec)}.why li:nth-child(3){background:var(--leaf)}.why li:nth-child(4){background:var(--bagc)}.why b{font:400 32px/1.1 Jua,sans-serif}.why h3{margin:0;font-size:18px}.why li div{font-size:16px;line-height:1.55}.why a{color:inherit;font-size:15px;display:inline-block;padding:6px 0}
 #toast{position:fixed;z-index:9;left:16px;right:16px;bottom:max(16px,env(safe-area-inset-bottom));max-width:460px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--ink);color:var(--bg);border-radius:10px;padding:8px 8px 8px 16px}#toast[hidden]{display:none}#toast button{min-height:44px;padding:0 14px;border:2px solid;border-radius:8px;background:none;font-weight:700;flex:none}
 .gone{list-style:none;padding:0;margin:12px 0 0}.gone li{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line)}
 .none{padding:14px 0;color:var(--soft)}
 .band{background:var(--tint);padding-block:44px;margin-top:20px}
-.new input,.new select{min-height:48px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);padding:0 12px;font-size:17px;width:100%}
+.new input,.new select{min-height:48px;border:1.5px solid var(--soft);border-radius:14px;background:var(--bg);padding:0 12px;font-size:17px;width:100%}
 .b{min-height:48px;padding:0 20px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:36px 44px}.two p{margin:10px 0 16px}
-.safe{background:var(--green);color:#fff;padding-block:48px}
+.safe{background:var(--leaf);padding-block:48px}
 .safe ul{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:20px 44px}.safe li b{display:block;font-size:19px}
-.tel{display:flex;gap:12px 36px;flex-wrap:wrap;margin-top:28px;padding-top:22px;border-top:1px solid #ffffff55}.tel b{font:400 40px/1 "Black Han Sans",sans-serif;display:block}
+.tel{display:flex;gap:12px 36px;flex-wrap:wrap;margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}.tel b{font:400 40px/1 Jua,sans-serif;display:block}
 footer{padding-block:28px 48px;color:var(--soft);font-size:15px}footer a{color:var(--act)}
 dialog{border:0;border-radius:12px;background:var(--bg);color:var(--ink);padding:24px;max-width:min(400px,calc(100vw - 32px))}dialog::backdrop{background:#000a}dialog div{display:flex;gap:10px;margin-top:18px}
-@media(max-width:760px){header .w,.two,.safe ul{grid-template-columns:minmax(0,1fr)}.cols{columns:1}header .w{padding-top:22px}nav .w{gap:6px;padding-block:6px}.seg{width:100%}nav button{padding:0 4px;flex:1;font-size:16px;white-space:nowrap}html{scroll-padding-top:114px}}
+@media(max-width:760px){.why ul{grid-template-columns:minmax(0,1fr)}.why li{grid-template-columns:84px minmax(0,1fr);padding:16px}.why b{font-size:27px}header .w,.two,.safe ul{grid-template-columns:minmax(0,1fr)}.cols{columns:1}header .w{padding-top:22px}nav .w{gap:6px;padding-block:6px}.seg{width:100%}nav button{padding:0 4px;flex:1;font-size:16px;white-space:nowrap}html{scroll-padding-top:114px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <div id="sv" data-s="on" role="status"><span id="svt"></span></div>
 <header><div class="w"><div>
-<h1>4인 가족 3일 생존가방</h1>
-<p>전기와 인터넷이 끊긴 72시간을 버티는 준비물입니다. 챙긴 것을 누르면 가방이 차오릅니다.</p>
+<h1>우리 가족 3일 든든가방</h1>
+<p>며칠 전기나 물이 끊겨도 편안히 지낼 수 있게 미리 조금씩 챙겨 두는 준비물입니다. 챙긴 것을 누르면 가방이 채워집니다.</p>
 <div class="big"><b id="pc">0%</b><span id="ct"></span></div><p style="margin-top:8px;font-weight:700"><span id="m3"></span></p>
 </div><svg id="bag" viewBox="0 0 440 470" role="group" aria-label="가방 칸별로 챙긴 정도"></svg></div></header>
-<div id="top"></div><nav aria-label="보기 고르기"><div class="w"><div class="seg"><button data-z="" aria-pressed="true">모두</button><button data-z="0" aria-pressed="false">생존가방</button><button data-z="1" aria-pressed="false">집 안 보관</button></div><div class="seg"><button data-f="all" aria-pressed="true">전체</button><button data-f="must" aria-pressed="false" aria-label="별 셋만">★★★</button><button data-f="left" aria-pressed="false">남은 것</button></div></div></nav>
+<section class="why"><div class="w"><h2>여러 나라가 권하는 기본 준비입니다</h2><p>비 오는 날을 위해 우산을 두는 것과 같습니다. 각 나라와 기관이 집집마다 3일쯤 지낼 준비를 해 두라고 안내합니다.</p><ul>
+<li><b>3일</b><div><h3>한국</h3>서울 강동구청은 가방을 72시간(3일) 기준으로, 가족 수대로 늘 준비해 두라고 안내합니다. 도봉구청의 비상대비 안내는 집에 둘 식량과 물로 30일분을 듭니다.<br><a href="https://gangdong.go.kr/web/newportal/contents/gdp_005_006_004_001_002">강동구청</a> · <a href="https://www.dobong.go.kr/Contents.asp?code=10010087&amp;tab=5">도봉구청</a></div></li>
+<li><b>3일</b><div><h3>영국</h3>정부의 ‘비 레디(Be Ready)’ 안내는 3일분 물과 음식을 챙기라고 합니다. 마실 물은 1인 하루 3L이고, 한 번에 다 갖추지 않아도 된다고 합니다.<br><a href="https://beready.campaign.gov.uk/be-ready-for-emergencies/">영국 정부 안내(영어)</a></div></li>
+<li><b>72시간</b><div><h3>유럽연합</h3>주민이 적어도 72시간은 스스로 지낼 수 있도록 지침을 만들기로 했습니다. 음식, 물, 약, 현금이 든 가방부터 준비하라고 안내합니다.<br><a href="https://commission.europa.eu/topics/preparedness/eu-preparedness-union-strategy_en">준비 전략(영어)</a> · <a href="https://commission.europa.eu/topics/preparedness_en">가방 안내(영어)</a></div></li>
+<li><b>3일~<br>1주일</b><div><h3>일본</h3>총리관저는 평소에 3일에서 1주일분의 물과 음식을 두라고 안내합니다. 마실 물은 1인 하루 3L이고, 들고 나갈 가방은 미리 싸 두라고 합니다.<br><a href="https://www.kantei.go.jp/jp/headline/bousai/sonae.html">일본 총리관저(일본어)</a></div></li></ul>
+<p style="font-size:15px;color:var(--soft)">2026년 12월 31일에 각 기관 누리집에서 확인했습니다. 권하는 내용이며 의무는 아닙니다.</p></div></section>
+<div id="top"></div><nav aria-label="보기 고르기"><div class="w"><div class="seg"><button data-z="" aria-pressed="true">모두</button><button data-z="0" aria-pressed="false">들고 갈 가방</button><button data-z="1" aria-pressed="false">집 안 보관</button></div><div class="seg"><button data-f="all" aria-pressed="true">전체</button><button data-f="must" aria-pressed="false" aria-label="별 셋만">★★★</button><button data-f="left" aria-pressed="false">남은 것</button></div></div></nav>
 <main>
-<div class="zone" data-zone="0"><div class="zh"><div class="w"><h2>생존가방에 넣을 것</h2><b id="t0"></b><p>대피할 때 바로 메고 나갑니다. 배낭 2~3개에 나눠 담아 현관 가까이 두세요. 불 없이 먹을 수 있는 음식만 넣습니다.</p></div></div><div class="w"><div class="cols" id="z0"></div><div id="n0"></div></div></div>
+<div class="zone" data-zone="0"><div class="zh"><div class="w"><h2>가방에 넣을 것</h2><b id="t0"></b><p>집을 잠시 떠날 때 바로 들고 나갑니다. 배낭 2~3개에 나눠 담아 현관 가까이 두세요. 불 없이 먹을 수 있는 음식만 넣습니다.</p></div></div><div class="w"><div class="cols" id="z0"></div><div id="n0"></div></div></div>
 <div class="zone home" data-zone="1"><div class="zh"><div class="w"><h2>집 안에 보관할 것</h2><b id="t1"></b><p>집에 머물 수 있을 때 씁니다. 무거운 물과 조리도구는 여기에 둡니다.</p></div></div><div class="w"><div class="cols" id="z1"></div><div id="n1"></div></div></div>
 <div class="band"><div class="w two"><div><h2>6개월마다 점검</h2><p id="cd"></p><button class="b" id="ck">오늘 점검했어요</button></div>
 <div><h2>처음부터 다시</h2><p>체크 표시만 모두 풉니다. 더하거나 지운 것은 그대로입니다.</p><button class="b" id="rs">체크 모두 풀기</button></div><div id="gw" style="grid-column:1/-1" hidden><h2>지운 것 되살리기</h2><ul class="gone" id="gl"></ul></div></div></div>
-<div class="safe"><div class="w"><h2>꼭 지킬 것</h2><ul>
-<li><b>버너는 창문을 열고</b>밀폐된 방이나 텐트 안에서는 켜지 않습니다. 일산화탄소에 중독될 수 있습니다. 버너보다 큰 냄비도 올리지 않습니다.</li>
-<li><b>촛불보다 랜턴</b>정전 때 촛불은 불이 나기 쉽습니다.</li>
+<div class="safe"><div class="w"><h2>이것만 기억해요</h2><ul>
+<li><b>버너는 창문을 열고</b>닫힌 방이나 텐트 안에서는 켜지 마세요. 냄새 없는 가스(일산화탄소)가 찰 수 있습니다. 냄비는 버너보다 작은 것을 씁니다.</li>
+<li><b>촛불보다 랜턴</b>랜턴은 넘어져도 불이 붙지 않아 마음이 놓입니다.</li>
 <li><b>물은 끊기기 전에 받기</b>고층 아파트는 정전되면 물도 끊길 수 있습니다. 소식을 들으면 욕조와 큰 통에 먼저 받으세요.</li>
 <li><b>이 목록은 종이로도</b>휴대폰이 꺼지면 이 화면을 볼 수 없습니다. 화면을 사진으로 찍어 두거나 옮겨 적어 가방에 넣으세요.</li></ul>
 <div class="tel"><span><b>119</b>화재·구조·구급</span><span><b>112</b>범죄 신고</span><span><b>110</b>정부 민원 안내</span></div></div></div>
 </main>
-<footer class="w"><p>별은 중요도입니다. ★★★ 없으면 위험한 것, ★★ 있으면 훨씬 버티기 쉬운 것, ★ 여유가 되면 챙길 것. 별을 누르면 바꿀 수 있습니다. 3일을 버티는 데 얼마나 필요한지를 보고 정한 것이며 공식 등급은 아닙니다.</p><p style="margin-top:10px">목록은 하나입니다. 이 주소를 연 사람은 모두 같은 목록을 보고, 누가 체크하거나 고치면 모두에게 똑같이 바뀝니다. 전화번호나 주소 같은 개인정보는 적지 마세요.</p><p style="margin-top:10px">물은 1인 하루 3L로 계산했습니다. 4명 × 3일 = 36L.</p><p style="margin-top:10px">참고: <a href="https://gangdong.go.kr/web/newportal/contents/gdp_005_006_004_001_002">강동구청 생존배낭 안내</a></p></footer>
+<footer class="w"><p>별은 중요도입니다. ★★★ 가장 먼저 챙길 것, ★★ 있으면 한결 편한 것, ★ 여유가 되면 챙길 것. 별을 누르면 바꿀 수 있습니다. 3일을 지내는 데 얼마나 필요한지를 보고 정한 것이며 공식 등급은 아닙니다.</p><p style="margin-top:10px">목록은 하나입니다. 이 주소를 연 사람은 모두 같은 목록을 보고, 누가 체크하거나 고치면 모두에게 똑같이 바뀝니다. 전화번호나 주소 같은 개인정보는 적지 마세요.</p><p style="margin-top:10px">물은 1인 하루 3L로 계산했습니다. 4명 × 3일 = 36L.</p></footer>
 <div id="toast" role="status" hidden><span id="tm"></span><button id="tb">되돌리기</button></div>
 <dialog id="dg"><p id="dm"></p><div><button class="b m" id="dy">네, 풀기</button><button class="b" id="dn">아니요</button></div></dialog>
 <script>
@@ -99,10 +106,10 @@ const G=[
 {id:"med",z:0,s:"약·위생",t:"약과 위생",l:[["rx","늘 먹는 약","3일치 이상","처방전 사본도 함께"],["aid","구급약","1세트","해열제, 소화제, 지사제, 소독약, 밴드, 거즈"],["mask","마스크","12장","1인 하루 1장"],["wet","물티슈·휴지","각 2팩","씻을 물을 아낍니다"],["san","손소독제","1개",""],["pad","생리대·기저귀","필요한 만큼","가족에 맞게"]]},
 {id:"warm",z:0,s:"보온·옷",t:"보온과 옷",l:[["foil","은박 담요","4장","얇고 가벼워 가방에 넣기 좋습니다"],["hot","핫팩","30개","1인 하루 2개에 여유분"],["rain","우비","4벌","비와 바람을 함께 막습니다"],["cloth","속옷·양말 여벌","4인분","젖지 않게 비닐에 싸기"],["glove","장갑·모자","4인분",""]]},
 {id:"doc",z:0,s:"서류·돈",t:"서류와 돈",l:[["cash","현금","조금","정전되면 카드가 안 될 수 있습니다. 천 원·만 원권으로"],["idc","신분증·보험증권 사본","1부","물에 젖지 않게 지퍼백에"],["call","가족 연락처와 만날 곳","1인 1장","종이에 적어 각자 지니기"],["key","집·차 여벌 열쇠","1벌",""]]},
-{id:"tool",z:0,s:"도구",t:"도구",l:[["whis","호루라기","4개","갇혔을 때 위치를 알립니다"],["knife","다용도칼","1개","아이 손이 닿지 않는 칸에"],["work","작업용 장갑","4켤레","깨진 유리나 잔해를 치울 때"],["tape","테이프·끈","각 1개",""],["bags","비닐봉투·지퍼백","20장",""]]},
+{id:"tool",z:0,s:"도구",t:"도구",l:[["whis","호루라기","4개","멀리서도 소리로 위치를 알려 줍니다"],["knife","다용도칼","1개","아이 손이 닿지 않는 칸에"],["work","작업용 장갑","4켤레","손을 다치지 않게"],["tape","테이프·끈","각 1개",""],["bags","비닐봉투·지퍼백","20장",""]]},
 {id:"cook",z:1,s:"물·조리",t:"물과 조리",l:[["w2","생수 2L","24병","12개 묶음 2개. 필요한 36L에 12L 여유"],["burn","휴대용 버너","1대","창문을 열고 쓰기"],["gas","부탄가스","6개","하루 2개"],["rice","즉석밥 210g","18개","하루 6개"],["ram","라면","10개","하루 3개쯤. 아이용은 순한맛"],["lite","라이터·성냥","2개",""]]},
 {id:"home",z:1,s:"생활",t:"집 안 생활",l:[["lan","랜턴","2개","거실 1개, 방 1개"],["wc","간이변기 세트","1세트","응고제 12회분이 함께 들어 있습니다"],["wcg","변기 응고제 추가","20회분","4명이 하루 10회쯤, 3일이면 30회"],["trash","쓰레기봉투","1묶음",""],["blan","담요나 침낭","4개","집에 있는 것부터 세어 보세요"],["tub","씻는 물 받을 통","1~2개","욕조도 씁니다"]]}];
-// 중요도 별: 3 없으면 위험, 2 있으면 훨씬 수월, 1 여유 되면
+// 중요도 별: 3 가장 먼저, 2 있으면 한결 편함, 1 여유 되면
 const ST={w500:3,bar:3,tuna:2,spoon:1,head:3,radio:3,pb:3,aa:2,aaa:2,rx:3,aid:3,mask:2,wet:2,san:1,pad:2,foil:3,hot:2,rain:2,cloth:2,glove:1,cash:3,idc:2,call:3,key:1,whis:2,knife:2,work:1,tape:1,bags:2,w2:3,burn:2,gas:2,rice:3,ram:2,lite:1,lan:3,wc:3,wcg:2,trash:2,blan:2,tub:2},star=n=>"★".repeat(n)+"☆".repeat(3-n);
 const API="https://script.google.com/macros/s/AKfycbwjOQf6NEvKePsTz3e76qnUtVSrCo0-_WSMeKiuwlB1FiXW-vKDU3w9yA2VAbpJZu6yqw/exec",KEY="survival-bag-one",SV={load:"목록을 불러오는 중입니다",saving:"저장하는 중입니다",on:"✓ 저장됨 · 모두 같은 목록을 봅니다",off:"인터넷 연결이 안 됩니다. 이 기기에 적어 두었다가 연결되면 올립니다"};
 const say=s=>{$("sv").dataset.s=s;$("svt").textContent=SV[s]},mem=(()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}})();
@@ -128,18 +135,23 @@ const put=o=>{for(const k in o)pend[k]={...pend[k],...o[k]};keep();draw();sync()
 const groups=gone=>{const own=[...new Set([...Object.keys(base),...Object.keys(pend)])].filter(k=>k.startsWith("g:")&&!G.some(g=>"g:"+g.id===k)).map(k=>({id:k.slice(2),l:[],...at(k)})).filter(g=>g.t).map(g=>({...g,s:g.t.length>6?g.t.slice(0,5)+"…":g.t})).sort((a,b)=>a.at-b.at);return[...G,...own].filter(g=>!at("g:"+g.id).x===!gone)};
 const items=(g,gone)=>[...g.l.map(([id,n,q,d])=>({id,n,q,d,...at("i:"+id)})),...[...new Set([...Object.keys(base),...Object.keys(pend)])].filter(k=>k.startsWith("i:")).map(k=>({id:k.slice(2),d:"",...at(k)})).filter(i=>i.g===g.id&&i.n).sort((a,b)=>a.at-b.at)].filter(i=>!i.x===!gone).map(i=>({...i,s:i.s||ST[i.id]||2})).sort((a,b)=>b.s-a.s);
 const row=i=>`<label class="i"><input type="checkbox" id="c-${esc(i.id)}" data-c="${esc(i.id)}"${i.done?" checked":""}><span class="n">${esc(i.n)}<button type="button" class="st s${i.s}" data-s="${esc(i.id)}" aria-label="중요도 별 ${i.s}개, 눌러서 바꾸기">${star(i.s)}</button></span><span class="q">${esc(i.q||"")}</span><span class="foot"><span class="d">${esc(i.d)}</span><button type="button" class="del" data-x="i:${esc(i.id)}" aria-label="${esc(i.n)} 삭제">삭제</button></span></label>`;
-const adder=(id,z)=>ADD===id?`<form class="new" data-a="${esc(id)}"><input id="an" aria-label="${z?"칸 이름":"준비물 이름"}" placeholder="${z?"칸 이름 (예: 반려동물)":"준비물 이름"}" maxlength="${z?20:60}" required>${z?"":`<input id="aq" aria-label="수량" placeholder="수량 (예: 2개)" maxlength="20"><select id="as" aria-label="중요도"><option value="3">★★★ 꼭</option><option value="2" selected>★★ 중요</option><option value="1">★ 여유 되면</option></select>`}<button class="b m">추가</button></form>`:`<button type="button" class="plus" data-o="${esc(id)}">${z?"+ 새 칸 만들기":"+ 준비물 추가"}</button>`;
+const adder=(id,z)=>ADD===id?`<form class="new" data-a="${esc(id)}"><input id="an" aria-label="${z?"칸 이름":"준비물 이름"}" placeholder="${z?"칸 이름 (예: 반려동물)":"준비물 이름"}" maxlength="${z?20:60}" required>${z?"":`<input id="aq" aria-label="수량" placeholder="수량 (예: 2개)" maxlength="20"><select id="as" aria-label="중요도"><option value="3">★★★ 먼저</option><option value="2" selected>★★ 중요</option><option value="1">★ 여유 되면</option></select>`}<button class="b m">추가</button></form>`:`<button type="button" class="plus" data-o="${esc(id)}">${z?"+ 새 칸 만들기":"+ 준비물 추가"}</button>`;
 function box(g,x,y,w,h){const a=items(g),n=a.filter(i=>i.done).length,f=a.length?n/a.length:0,c=x+w/2,m=y+h/2,id=esc(g.id),t=esc(g.s),two=h>=52;
-return`<a href="#g-${id}" aria-label="${esc(g.t)} ${a.length}개 중 ${n}개"><clipPath id="k-${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="9"/></clipPath><g clip-path="url(#k-${id})"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#f4efe2"/><rect x="${x}" y="${y+h*(1-f)}" width="${w}" height="${h*f}" fill="#ffc83d"/><rect x="${x}" y="${y}" width="${w}" height="6" fill="#0002"/></g>${two?`<text x="${c}" y="${m}" text-anchor="middle" font-size="16" fill="#14231d">${t}</text><text x="${c}" y="${m+20}" text-anchor="middle" font-size="15" fill="#14231d">${n}/${a.length}</text>`:`<text x="${c}" y="${m+7}" text-anchor="middle" font-size="13" fill="#14231d">${t} ${n}/${a.length}</text>`}</a>`}
+return`<a href="#g-${id}" aria-label="${esc(g.t)} ${a.length}개 중 ${n}개"><clipPath id="k-${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14"/></clipPath><g clip-path="url(#k-${id})"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#fffaf0"/><rect x="${x}" y="${y+h*(1-f)}" width="${w}" height="${h*f}" fill="#ffd874"/><rect x="${x}" y="${y}" width="${w}" height="5" fill="#0000000d"/></g>${two?`<text x="${c}" y="${m}" text-anchor="middle" font-size="16" fill="#35394a">${t}</text><text x="${c}" y="${m+20}" text-anchor="middle" font-size="15" fill="#35394a">${n}/${a.length}</text>`:`<text x="${c}" y="${m+7}" text-anchor="middle" font-size="13" fill="#35394a">${t} ${n}/${a.length}</text>`}</a>`}
 function bag(gs){
  let o="";const tool=gs.find(g=>g.id==="tool"),b=gs.filter(g=>!g.z&&g!==tool),h=gs.filter(g=>g.z);
  if(tool)o+=box(tool,28,196,66,140);
  const odd=b.length%2,R=Math.ceil(b.length/2),H=R?(252-10*(R-1))/R:0;
  b.forEach((g,i)=>{const p=odd?i+1:i,r=p>>1,wide=odd&&!i;o+=box(g,wide?118:118+(p%2)*106,96+r*(H+10),wide?204:98,H)});
  const C=h.length===4?2:Math.min(3,h.length||1),K=Math.max(1,Math.ceil(h.length/C)),W=(320-8*(C-1))/C,B=398+K*68;
- h.forEach((g,i)=>o+=box(g,60+(i%C)*(W+8),398+Math.floor(i/C)*68,W,60));
- $("bag").setAttribute("viewBox",`0 0 440 ${B+10}`);
- $("bag").innerHTML=`<ellipse cx="220" cy="${B}" rx="205" ry="9" fill="#0003"/><path d="M178 44V26q0-18 42-18t42 18v18" fill="none" stroke="#0a2b23" stroke-width="13"/><rect x="16" y="180" width="96" height="172" rx="20" fill="#0d372d"/><rect x="328" y="180" width="60" height="172" rx="20" fill="#0a2b23"/><clipPath id="kb"><path d="M98 120q0-84 122-84t122 84v216q0 32-32 32H130q-32 0-32-32z"/></clipPath><path d="M98 120q0-84 122-84t122 84v216q0 32-32 32H130q-32 0-32-32z" fill="#17594a"/><path clip-path="url(#kb)" d="M322 30h20v306q0 32-32 32h-26q38-8 38-50z" fill="#0f4337"/><path d="M126 82q22-28 94-28t94 28" fill="none" stroke="#dfe7e2" stroke-width="7" stroke-linecap="round"/><rect x="342" y="204" width="34" height="112" rx="11" fill="#bfe3ef"/><rect x="349" y="192" width="20" height="15" rx="4" fill="#f4efe2"/><rect x="342" y="246" width="34" height="28" fill="#4a9dba"/><path d="M40 386h360v${B-406}q0 10-10 10H50q-10 0-10-10z" fill="#8a5a34"/><rect x="34" y="380" width="372" height="13" rx="4" fill="#b27a4a"/>`+o;
+ h.forEach((g,i)=>o+=box(g,60+(i%C)*(W+8),446+Math.floor(i/C)*68,W,60));
+ const E=B+48;$("bag").setAttribute("viewBox",`0 0 440 ${E+12}`);
+ const cloud=(x,y,k)=>`<path transform="translate(${x} ${y}) scale(${k})" d="M14 34a14 14 0 0 1 2-28 20 20 0 0 1 37-2 16 16 0 0 1 21 15 8 8 0 0 1-2 15z" fill="#fff" opacity=".9"/>`;
+ $("bag").innerHTML=`<circle cx="392" cy="50" r="30" fill="#ffd874"/>${cloud(14,40,1.1)}${cloud(338,104,.9)}<path d="M-1600 ${E+90}V440Q-500 380 0 400q90-46 220-36t220 10Q1000 400 1800 380V${E+90}z" fill="#b9dfae"/><path d="M-1600 ${E+90}V470Q-600 480 0 450q120-34 240-18t200 6Q1000 470 1800 440V${E+90}z" fill="#a3d29a"/>
+<path d="M182 44V30q0-18 38-18t38 18v14" fill="none" stroke="#e07f6b" stroke-width="12" stroke-linecap="round"/><rect x="18" y="184" width="96" height="166" rx="26" fill="#f08d78"/><rect x="328" y="184" width="60" height="166" rx="26" fill="#ea8570"/>
+<clipPath id="kb"><path d="M98 126q0-88 122-88t122 88v200q0 42-42 42H140q-42 0-42-42z"/></clipPath><path d="M98 126q0-88 122-88t122 88v200q0 42-42 42H140q-42 0-42-42z" fill="#ffa893"/><path clip-path="url(#kb)" d="M326 30h20v340h-60q40-6 40-50z" fill="#f7937d"/><path d="M130 82q24-24 90-24t90 24" fill="none" stroke="#fff1e8" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 11"/>
+<rect x="342" y="210" width="32" height="104" rx="13" fill="#cfeaf7"/><rect x="348" y="197" width="20" height="16" rx="5" fill="#fffaf0"/><rect x="342" y="248" width="32" height="28" fill="#7fbfe0"/>
+<rect x="318" y="384" width="26" height="40" rx="3" fill="#d98a6c"/><rect x="42" y="424" width="356" height="${E-424}" rx="8" fill="#ffe3b8"/><path d="M26 436q-8-6 2-12l176-46q16-4 32 0l176 46q10 6 2 12z" fill="#6fa6cf"/><path d="M26 436q-6-5-1-9h390q5 4-1 9z" fill="#5c93bd"/>`+o;
 }
 function draw(){
  late=false;const gs=groups(),all=gs.flatMap(g=>items(g)),n=all.filter(i=>i.done).length;
@@ -148,7 +160,7 @@ function draw(){
   $("n"+z).innerHTML=adder("zone"+z,1)}
  $("pc").textContent=(all.length?Math.floor(n/all.length*100):0)+"%";$("ct").textContent=`${all.length}가지 중 ${n}가지 챙김`;
  for(const z of[0,1]){const a=gs.filter(g=>(g.z||0)===z).flatMap(g=>items(g));$("t"+z).textContent=`${a.filter(i=>i.done).length}/${a.length}`}
- const m3=all.filter(i=>i.s===3);$("m3").textContent=`★★★ 꼭 필요한 ${m3.length}가지 중 ${m3.filter(i=>i.done).length}가지 챙김`;
+ const m3=all.filter(i=>i.s===3);$("m3").textContent=`★★★ 먼저 챙길 ${m3.length}가지 중 ${m3.filter(i=>i.done).length}가지 챙김`;
  const c=at("e:checked").v;if(c){const[y,m,d]=c.split("-").map(Number),x=new Date(y,m+5,1);x.setDate(Math.min(d,new Date(y,m+6,0).getDate()));$("cd").textContent=`마지막 점검 ${y}년 ${m}월 ${d}일. 다음 점검은 ${x.getFullYear()}년 ${x.getMonth()+1}월 ${x.getDate()}일입니다.${x<=new Date()?" 점검할 때가 됐습니다.":""}`}else $("cd").textContent="아직 점검한 날이 없습니다. 유통기한이 가까운 음식은 먹고 새로 채우고, 건전지와 보조배터리를 확인하세요.";
  const gone=[...groups(1).map(g=>["g:"+g.id,g.t+" 칸"]),...gs.flatMap(g=>items(g,1).map(i=>["i:"+i.id,i.n]))];
  $("gw").hidden=!gone.length;$("gl").innerHTML=gone.map(([k,t])=>`<li>${esc(t)}<button type="button" class="del" data-r="${esc(k)}">되살리기</button></li>`).join("");
