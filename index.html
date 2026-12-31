@@ -35,20 +35,25 @@ nav output{margin-left:auto;font-weight:700;font-size:15px}
 .zone{padding-block:44px 8px}.zone>p{margin-top:10px;color:var(--soft);max-width:42em}
 .cols{columns:2;column-gap:44px;margin-top:22px}
 section.g{break-inside:avoid;padding-bottom:30px}
-.g h3{display:flex;justify-content:space-between;align-items:baseline;margin:0;padding-bottom:8px;border-bottom:3px solid var(--ink);font-size:20px;line-height:1.3}
-.g h3 span{font-size:15px;color:var(--soft);flex:none}.g.full h3{border-color:var(--act)}.g.full h3 span{color:var(--act)}
-.i{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:2px 12px;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer;align-items:start}
+.g h3{display:flex;gap:10px;align-items:baseline;margin:0;padding-bottom:8px;border-bottom:3px solid var(--ink);font-size:20px;line-height:1.3}
+.g h3 span{font-size:15px;color:var(--soft);flex:none;margin-left:auto}.g.full h3{border-color:var(--act)}.g.full h3 span{color:var(--act)}
+.i{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:2px 12px;position:relative;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer;align-items:start}
 .i input{appearance:none;width:28px;height:28px;margin:0;border:2px solid var(--ink);border-radius:7px;background:var(--bg);cursor:pointer;display:grid;place-items:center}
 .i input:checked{background:var(--act);border-color:var(--act)}
 .i input:checked::after{content:"";width:8px;height:14px;border:solid var(--on);border-width:0 3.5px 3.5px 0;transform:translateY(-2px) rotate(45deg)}
 .n{font-weight:700;line-height:1.45}.q{font-weight:700;color:var(--act);text-align:right;line-height:1.45;max-width:8.5em}
 .d{grid-column:2/-1;color:var(--soft);font-size:15px;line-height:1.5}
 .i:has(:checked) .n{text-decoration:line-through;text-decoration-thickness:2px;color:var(--soft)}
-.x{grid-column:2/-1;justify-self:start;min-height:44px;padding:0;border:0;background:none;color:var(--act);text-decoration:underline;font-size:15px}
+.del{min-height:44px;margin:-6px -8px -10px 0;padding:0 8px;border:0;background:none;color:var(--soft);font-size:15px;font-weight:500;text-decoration:underline;flex:none}
+.foot{grid-column:2/-1;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.plus{width:100%;min-height:48px;margin-top:12px;border:2px dashed var(--soft);border-radius:8px;background:none;font-weight:700}
+.new{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:8px;margin:12px 0 0}.new .b{padding:0 8px}.new input:first-child:nth-last-child(3){grid-column:1/-1}
+.zone>.plus,.zone>.new{max-width:520px;margin-bottom:24px}
+#toast{position:fixed;z-index:9;left:16px;right:16px;bottom:max(16px,env(safe-area-inset-bottom));max-width:460px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--ink);color:var(--bg);border-radius:10px;padding:8px 8px 8px 16px}#toast[hidden]{display:none}#toast button{min-height:44px;padding:0 14px;border:2px solid;border-radius:8px;background:none;font-weight:700;flex:none}
+.gone{list-style:none;padding:0;margin:12px 0 0}.gone li{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line)}
 .none{padding:14px 0;color:var(--soft)}
 .band{background:var(--tint);padding-block:44px;margin-top:20px}
-form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,220px) auto;gap:10px;margin-top:18px}
-form input,form select{min-height:48px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);padding:0 12px;font-size:17px;width:100%}
+.new input{min-height:48px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);padding:0 12px;font-size:17px;width:100%}
 .b{min-height:48px;padding:0 20px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:36px 44px}.two p{margin:10px 0 16px}
 .safe{background:var(--green);color:#fff;padding-block:48px}
@@ -56,7 +61,7 @@ form input,form select{min-height:48px;border:2px solid var(--ink);border-radius
 .tel{display:flex;gap:12px 36px;flex-wrap:wrap;margin-top:28px;padding-top:22px;border-top:1px solid #ffffff55}.tel b{font:400 40px/1 "Black Han Sans",sans-serif;display:block}
 footer{padding-block:28px 48px;color:var(--soft);font-size:15px}footer a{color:var(--act)}
 dialog{border:0;border-radius:12px;background:var(--bg);color:var(--ink);padding:24px;max-width:min(400px,calc(100vw - 32px))}dialog::backdrop{background:#000a}dialog div{display:flex;gap:10px;margin-top:18px}
-@media(max-width:760px){header .w,.two,.safe ul{grid-template-columns:minmax(0,1fr)}.cols{columns:1}form{grid-template-columns:minmax(0,1fr)}header .w{padding-top:22px}nav button{padding:0 12px}nav output{width:100%;margin:0}html{scroll-padding-top:116px}}
+@media(max-width:760px){header .w,.two,.safe ul{grid-template-columns:minmax(0,1fr)}.cols{columns:1}header .w{padding-top:22px}nav button{padding:0 12px}nav output{width:100%;margin:0}html{scroll-padding-top:116px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <div id="sv" data-s="on" role="status"><span id="svt"></span></div>
@@ -67,11 +72,10 @@ dialog{border:0;border-radius:12px;background:var(--bg);color:var(--ink);padding
 </div><svg id="bag" viewBox="0 0 440 470" role="group" aria-label="가방 칸별로 챙긴 정도"></svg></div></header>
 <nav aria-label="보기 고르기"><div class="w"><button data-f="all" aria-pressed="true">전체</button><button data-f="left" aria-pressed="false">남은 것</button><button data-f="buy" aria-pressed="false">살 것</button><output id="won"></output></div></nav>
 <main>
-<div class="w zone"><h2>들고 나갈 가방</h2><p>대피할 때 바로 메고 나갑니다. 배낭 2~3개에 나눠 담아 현관 가까이 두세요. 불 없이 먹을 수 있는 음식만 넣습니다.</p><div class="cols" id="z0"></div></div>
-<div class="w zone"><h2>집에 둘 비축품</h2><p>집에 머물 수 있을 때 씁니다. 무거운 물과 조리도구는 여기에 둡니다.</p><div class="cols" id="z1"></div></div>
-<div class="band"><div class="w two"><div style="grid-column:1/-1"><h2>우리 집에 필요한 것 더하기</h2><form id="add"><input id="at" aria-label="준비물 이름" placeholder="예: 안경 여벌" maxlength="60" required><select id="ag" aria-label="넣을 칸"></select><button class="b m">더하기</button></form></div>
-<div><h2>6개월마다 점검</h2><p id="cd"></p><button class="b" id="ck">오늘 점검했어요</button></div>
-<div><h2>처음부터 다시</h2><p>체크 표시만 모두 풉니다. 직접 더한 준비물은 남습니다.</p><button class="b" id="rs">체크 모두 풀기</button></div></div></div>
+<div class="w zone"><h2>들고 나갈 가방</h2><p>대피할 때 바로 메고 나갑니다. 배낭 2~3개에 나눠 담아 현관 가까이 두세요. 불 없이 먹을 수 있는 음식만 넣습니다.</p><div class="cols" id="z0"></div><div id="n0"></div></div>
+<div class="w zone"><h2>집에 둘 비축품</h2><p>집에 머물 수 있을 때 씁니다. 무거운 물과 조리도구는 여기에 둡니다.</p><div class="cols" id="z1"></div><div id="n1"></div></div>
+<div class="band"><div class="w two"><div><h2>6개월마다 점검</h2><p id="cd"></p><button class="b" id="ck">오늘 점검했어요</button></div>
+<div><h2>처음부터 다시</h2><p>체크 표시만 모두 풉니다. 더하거나 지운 것은 그대로입니다.</p><button class="b" id="rs">체크 모두 풀기</button></div><div id="gw" style="grid-column:1/-1" hidden><h2>지운 것 되살리기</h2><ul class="gone" id="gl"></ul></div></div></div>
 <div class="safe"><div class="w"><h2>꼭 지킬 것</h2><ul>
 <li><b>버너는 창문을 열고</b>밀폐된 방이나 텐트 안에서는 켜지 않습니다. 일산화탄소에 중독될 수 있습니다. 버너보다 큰 냄비도 올리지 않습니다.</li>
 <li><b>촛불보다 랜턴</b>정전 때 촛불은 불이 나기 쉽습니다.</li>
@@ -79,7 +83,8 @@ dialog{border:0;border-radius:12px;background:var(--bg);color:var(--ink);padding
 <li><b>이 목록은 종이로도</b>휴대폰이 꺼지면 이 화면을 볼 수 없습니다. 화면을 사진으로 찍어 두거나 옮겨 적어 가방에 넣으세요.</li></ul>
 <div class="tel"><span><b>119</b>화재·구조·구급</span><span><b>112</b>범죄 신고</span><span><b>110</b>정부 민원 안내</span></div></div></div>
 </main>
-<footer class="w"><p>체크한 내용은 지금 쓰는 휴대폰이나 컴퓨터의 이 브라우저에만 저장됩니다. 다른 사람에게 보이지 않고, 다른 기기로 옮겨 가지도 않습니다. 브라우저 기록을 지우면 체크도 지워집니다.</p><p style="margin-top:10px">물은 1인 하루 3L로 계산했습니다. 4명 × 3일 = 36L. 가격은 2026년 12월 31일 폴센트에서 본 쿠팡 가격을 낱개 값으로 나눠 필요한 만큼만 셈한 어림값입니다. 일부는 더 전에 기록된 값이고, 묶음으로만 팔면 실제 결제 금액은 더 큽니다. 가격이 없는 준비물은 합계에 들어 있지 않습니다.</p><p style="margin-top:10px">참고: <a href="https://gangdong.go.kr/web/newportal/contents/gdp_005_006_004_001_002">강동구청 생존배낭 안내</a></p></footer>
+<footer class="w"><p>목록은 하나입니다. 이 주소를 연 사람은 모두 같은 목록을 보고, 누가 체크하거나 고치면 모두에게 똑같이 바뀝니다. 전화번호나 주소 같은 개인정보는 적지 마세요.</p><p style="margin-top:10px">물은 1인 하루 3L로 계산했습니다. 4명 × 3일 = 36L. 가격은 2026년 12월 31일 폴센트에서 본 쿠팡 가격을 낱개 값으로 나눠 필요한 만큼만 셈한 어림값입니다. 일부는 더 전에 기록된 값이고, 묶음으로만 팔면 실제 결제 금액은 더 큽니다. 가격이 없는 준비물은 합계에 들어 있지 않습니다.</p><p style="margin-top:10px">참고: <a href="https://gangdong.go.kr/web/newportal/contents/gdp_005_006_004_001_002">강동구청 생존배낭 안내</a></p></footer>
+<div id="toast" role="status" hidden><span id="tm"></span><button id="tb">되돌리기</button></div>
 <dialog id="dg"><p id="dm"></p><div><button class="b m" id="dy">네, 풀기</button><button class="b" id="dn">아니요</button></div></dialog>
 <script>
 {
@@ -94,44 +99,75 @@ const G=[
 {id:"tool",z:0,s:"도구",t:"도구",l:[["whis","호루라기","4개","갇혔을 때 위치를 알립니다"],["knife","다용도칼","1개","아이 손이 닿지 않는 칸에"],["work","작업용 장갑","4켤레","깨진 유리나 잔해를 치울 때"],["tape","테이프·끈","각 1개",""],["bags","비닐봉투·지퍼백","20장",""]]},
 {id:"cook",z:1,s:"물·조리",t:"물과 조리",l:[["w2","생수 2L","24병","12개 묶음 2개. 필요한 36L에 12L 여유. 탐사수 기준",13180],["burn","휴대용 버너","1대","썬터치 휴대용 가스레인지 기준",19570],["gas","부탄가스","6개","하루 2개",7245],["rice","즉석밥 210g","18개","하루 6개. 햇반 36개 상자의 낱개 값",19895],["ram","라면","10개","하루 3개쯤. 아이용은 순한맛",6435],["lite","라이터·성냥","2개",""]]},
 {id:"home",z:1,s:"생활",t:"집 안 생활",l:[["lan","랜턴","2개","거실 1개, 방 1개",13580],["wc","간이변기 세트","1세트","응고제 12회분이 함께 들어 있습니다",36580],["wcg","변기 응고제 추가","20회분","4명이 하루 10회쯤, 3일이면 30회"],["trash","쓰레기봉투","1묶음",""],["blan","담요나 침낭","4개","집에 있는 것부터 세어 보세요"],["tub","씻는 물 받을 통","1~2개","욕조도 씁니다"]]}];
-const GR=["done","mine","etc"],KEY="survival-bag-3d";
-const say=ok=>{$("sv").dataset.s=ok?"on":"off";$("svt").textContent=ok?"✓ 체크한 내용은 이 기기에 저장됩니다":"이 브라우저에서는 저장되지 않습니다. 사파리나 크롬에서 열어 주세요"};
-const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}};
-const keep=s=>{try{localStorage.setItem(KEY,JSON.stringify(s));say(true)}catch(e){say(false)}};
-const copy=m=>Object.fromEntries(GR.map(g=>[g,{...m[g]}]));
-let S=copy(load()),F="all";
-const mine=()=>Object.entries(S.mine).map(([id,v])=>{try{return{id,...JSON.parse(v)}}catch(e){return null}}).filter(Boolean).sort((a,b)=>a.at-b.at);
-const items=g=>[...g.l.map(([id,n,q,d,p])=>({id,n,q,d,p})),...mine().filter(m=>m.g===g.id).map(m=>({id:m.id,n:m.n,q:"",d:"",own:1}))];
-const row=i=>`<label class="i"><input type="checkbox" id="c-${esc(i.id)}" data-c="${esc(i.id)}"${S.done[i.id]?" checked":""}><span class="n">${esc(i.n)}</span><span class="q">${esc(i.q)}</span>${i.d||i.p?`<span class="d">${esc(i.d)}${i.p?`${i.d?" · ":""}<b>약 ${won(i.p)}원</b>`:""}</span>`:""}${i.own?`<button type="button" class="x" data-x="${esc(i.id)}">이 준비물 빼기</button>`:""}</label>`;
-// 가방 그림의 칸: [x,y,너비,높이]
-const P={light:[118,96,204,62],food:[118,168,98,96],warm:[224,168,98,96],med:[118,274,98,74],doc:[224,274,98,74],tool:[28,196,66,140],cook:[60,398,156,60],home:[224,398,156,60]};
-function pocket(g){const[x,y,w,h]=P[g.id],a=items(g),n=a.filter(i=>S.done[i.id]).length,f=a.length?n/a.length:0,c=x+w/2,m=y+h/2;
-return`<a href="#g-${g.id}" aria-label="${g.s} ${a.length}개 중 ${n}개"><clipPath id="k-${g.id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="9"/></clipPath><g clip-path="url(#k-${g.id})"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#f4efe2"/><rect x="${x}" y="${y+h*(1-f)}" width="${w}" height="${h*f}" fill="#ffc83d"/><rect x="${x}" y="${y}" width="${w}" height="7" fill="#0002"/></g><text x="${c}" y="${m}" text-anchor="middle" font-size="17" fill="#14231d">${g.s}</text><text x="${c}" y="${m+21}" text-anchor="middle" font-size="16" fill="#14231d">${n}/${a.length}</text></a>`}
-function bag(){$("bag").innerHTML=`<ellipse cx="220" cy="464" rx="205" ry="9" fill="#0003"/>
-<path d="M178 44V26q0-18 42-18t42 18v18" fill="none" stroke="#0a2b23" stroke-width="13"/>
-<rect x="16" y="180" width="96" height="172" rx="20" fill="#0d372d"/><rect x="328" y="180" width="60" height="172" rx="20" fill="#0a2b23"/>
-<path d="M98 120q0-84 122-84t122 84v216q0 32-32 32H130q-32 0-32-32z" fill="#17594a"/><clipPath id="kb"><path d="M98 120q0-84 122-84t122 84v216q0 32-32 32H130q-32 0-32-32z"/></clipPath><path clip-path="url(#kb)" d="M322 30h20v306q0 32-32 32h-26q38-8 38-50z" fill="#0f4337"/>
-<path d="M126 82q22-28 94-28t94 28" fill="none" stroke="#dfe7e2" stroke-width="7" stroke-linecap="round"/>
-<rect x="342" y="204" width="34" height="112" rx="11" fill="#bfe3ef"/><rect x="349" y="192" width="20" height="15" rx="4" fill="#f4efe2"/><rect x="342" y="246" width="34" height="28" fill="#4a9dba"/>
-<path d="M40 386h360v66q0 10-10 10H50q-10 0-10-10z" fill="#8a5a34"/><rect x="34" y="380" width="372" height="13" rx="4" fill="#b27a4a"/>`+G.map(pocket).join("")}
-function draw(){
- const all=G.flatMap(items),n=all.filter(i=>S.done[i.id]).length,left=all.filter(i=>i.p&&!S.done[i.id]);
- for(const z of[0,1]){const h=G.filter(g=>g.z===z).map(g=>{const a=items(g),k=a.filter(i=>S.done[i.id]).length,v=a.filter(i=>F==="all"||!S.done[i.id]&&(F==="left"||i.p));return`<section class="g${k===a.length?" full":""}" id="g-${g.id}"><h3>${g.t}<span>${k===a.length?"다 챙김":`${k}/${a.length}`}</span></h3>${v.map(row).join("")||`<p class="none">${F==="buy"?"여기서 더 살 것은 없습니다.":"이 칸은 다 챙겼습니다."}</p>`}</section>`}).join("");$("z"+z).innerHTML=h}
- $("pc").textContent=Math.floor(n/all.length*100)+"%";$("ct").textContent=`${all.length}가지 중 ${n}가지 챙김`;
- $("won").textContent=left.length?`남은 살 것 약 ${won(left.reduce((s,i)=>s+i.p,0))}원`:"가격을 적은 것은 모두 준비됨";
- const c=S.etc.checked;if(c){const[y,m,d]=c.split("-").map(Number),x=new Date(y,m+5,1);x.setDate(Math.min(d,new Date(y,m+6,0).getDate()));$("cd").textContent=`마지막 점검 ${y}년 ${m}월 ${d}일. 다음 점검은 ${x.getFullYear()}년 ${x.getMonth()+1}월 ${x.getDate()}일입니다.${x<=new Date()?" 점검할 때가 됐습니다.":""}`}else $("cd").textContent="아직 점검한 날이 없습니다. 유통기한이 가까운 음식은 먹고 새로 채우고, 건전지와 보조배터리를 확인하세요.";
- bag();
+const API="https://script.google.com/macros/s/AKfycbwjOQf6NEvKePsTz3e76qnUtVSrCo0-_WSMeKiuwlB1FiXW-vKDU3w9yA2VAbpJZu6yqw/exec",KEY="survival-bag-one",SV={load:"목록을 불러오는 중입니다",saving:"저장하는 중입니다",on:"✓ 저장됨 · 모두 같은 목록을 봅니다",off:"인터넷 연결이 안 됩니다. 이 기기에 적어 두었다가 연결되면 올립니다"};
+const say=s=>{$("sv").dataset.s=s;$("svt").textContent=SV[s]},mem=(()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}})();
+let base=mem.base||{},pend=mem.pend||{},F="all",ADD="",busy=false,late=false,undo=null,tt=0;
+const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify({base,pend}))}catch(e){}};
+const at=k=>({...base[k],...pend[k]});
+// 서버와 맞추기: 못 올린 것이 있으면 올리고, 없으면 새 목록만 받는다. 한 번에 하나씩만 보낸다.
+async function sync(){
+ if(busy)return;busy=true;const sent=JSON.parse(JSON.stringify(pend)),up=Object.keys(sent).length>0;let ok=false;
+ if(up)say("saving");
+ try{const keys=Object.keys(sent).slice(0,150),ops=Object.fromEntries(keys.map(k=>[k,sent[k]]));
+  const c=new AbortController(),t=setTimeout(()=>c.abort(),25000);
+  const j=await fetch(API,up?{method:"POST",body:JSON.stringify({ops}),signal:c.signal}:{signal:c.signal}).then(r=>r.json()).finally(()=>clearTimeout(t));
+  if(!j.ok)throw 0;
+  const was=JSON.stringify(base);base=j.d;
+  if(up)for(const k of keys){for(const f in sent[k])if(pend[k]&&pend[k][f]===sent[k][f])delete pend[k][f];if(pend[k]&&!Object.keys(pend[k]).length)delete pend[k]}
+  keep();ok=true;if(was!==JSON.stringify(base))show();
+ }catch(e){}
+ busy=false;say(ok?(Object.keys(pend).length?"saving":"on"):"off");
+ if(ok&&Object.keys(pend).length)sync();
 }
-const put=()=>{keep(S);draw()};
-document.addEventListener("change",e=>{const c=e.target.dataset.c;if(!c)return;if(e.target.checked)S.done[c]=Date.now();else delete S.done[c];put();($("c-"+c)||document.querySelector("nav [aria-pressed=true]")).focus({preventScroll:true})});
-document.addEventListener("click",e=>{const x=e.target.dataset.x,f=e.target.dataset.f;if(x){e.preventDefault();delete S.mine[x];delete S.done[x];put()}if(f){F=f;document.querySelectorAll("[data-f]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===f));draw()}});
-$("ag").innerHTML=G.map(g=>`<option value="${g.id}">${g.z?"집":"가방"} · ${g.s}</option>`).join("");
-$("add").onsubmit=e=>{e.preventDefault();const n=$("at").value.trim();if(!n)return;const at=Date.now();S.mine["m"+at]=JSON.stringify({n,g:$("ag").value,at});$("at").value="";put()};
-$("ck").onclick=()=>{const d=new Date();S.etc.checked=[d.getFullYear(),d.getMonth()+1,d.getDate()].join("-");put()};
-$("rs").onclick=()=>{$("dm").textContent="체크 표시를 모두 풀까요?";$("dg").showModal()};
-$("dn").onclick=()=>$("dg").close();$("dy").onclick=()=>{S.done={};$("dg").close();put()};
-addEventListener("storage",e=>{if(e.key===KEY){S=copy(load());draw()}});
-draw();keep(S);
+const put=o=>{for(const k in o)pend[k]={...pend[k],...o[k]};keep();draw();sync()};
+const groups=gone=>{const own=[...new Set([...Object.keys(base),...Object.keys(pend)])].filter(k=>k.startsWith("g:")&&!G.some(g=>"g:"+g.id===k)).map(k=>({id:k.slice(2),l:[],...at(k)})).filter(g=>g.t).map(g=>({...g,s:g.t.length>6?g.t.slice(0,5)+"…":g.t})).sort((a,b)=>a.at-b.at);return[...G,...own].filter(g=>!at("g:"+g.id).x===!gone)};
+const items=(g,gone)=>[...g.l.map(([id,n,q,d,p])=>({id,n,q,d,p,...at("i:"+id)})),...[...new Set([...Object.keys(base),...Object.keys(pend)])].filter(k=>k.startsWith("i:")).map(k=>({id:k.slice(2),d:"",...at(k)})).filter(i=>i.g===g.id&&i.n).sort((a,b)=>a.at-b.at)].filter(i=>!i.x===!gone);
+const row=i=>`<label class="i"><input type="checkbox" id="c-${esc(i.id)}" data-c="${esc(i.id)}"${i.done?" checked":""}><span class="n">${esc(i.n)}</span><span class="q">${esc(i.q||"")}</span><span class="foot"><span class="d">${esc(i.d)}${i.p?`${i.d?" · ":""}<b>약 ${won(i.p)}원</b>`:""}</span><button type="button" class="del" data-x="i:${esc(i.id)}" aria-label="${esc(i.n)} 삭제">삭제</button></span></label>`;
+const adder=(id,z)=>ADD===id?`<form class="new" data-a="${esc(id)}"><input id="an" aria-label="${z?"칸 이름":"준비물 이름"}" placeholder="${z?"칸 이름 (예: 반려동물)":"준비물 이름"}" maxlength="${z?20:60}" required>${z?"":`<input id="aq" aria-label="수량" placeholder="수량 (예: 2개)" maxlength="20">`}<button class="b m">추가</button></form>`:`<button type="button" class="plus" data-o="${esc(id)}">${z?"+ 새 칸 만들기":"+ 준비물 추가"}</button>`;
+function box(g,x,y,w,h){const a=items(g),n=a.filter(i=>i.done).length,f=a.length?n/a.length:0,c=x+w/2,m=y+h/2,id=esc(g.id),t=esc(g.s),two=h>=52;
+return`<a href="#g-${id}" aria-label="${esc(g.t)} ${a.length}개 중 ${n}개"><clipPath id="k-${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="9"/></clipPath><g clip-path="url(#k-${id})"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#f4efe2"/><rect x="${x}" y="${y+h*(1-f)}" width="${w}" height="${h*f}" fill="#ffc83d"/><rect x="${x}" y="${y}" width="${w}" height="6" fill="#0002"/></g>${two?`<text x="${c}" y="${m}" text-anchor="middle" font-size="16" fill="#14231d">${t}</text><text x="${c}" y="${m+20}" text-anchor="middle" font-size="15" fill="#14231d">${n}/${a.length}</text>`:`<text x="${c}" y="${m+7}" text-anchor="middle" font-size="13" fill="#14231d">${t} ${n}/${a.length}</text>`}</a>`}
+function bag(gs){
+ let o="";const tool=gs.find(g=>g.id==="tool"),b=gs.filter(g=>!g.z&&g!==tool),h=gs.filter(g=>g.z);
+ if(tool)o+=box(tool,28,196,66,140);
+ const odd=b.length%2,R=Math.ceil(b.length/2),H=R?(252-10*(R-1))/R:0;
+ b.forEach((g,i)=>{const p=odd?i+1:i,r=p>>1,wide=odd&&!i;o+=box(g,wide?118:118+(p%2)*106,96+r*(H+10),wide?204:98,H)});
+ const C=h.length===4?2:Math.min(3,h.length||1),K=Math.max(1,Math.ceil(h.length/C)),W=(320-8*(C-1))/C,B=398+K*68;
+ h.forEach((g,i)=>o+=box(g,60+(i%C)*(W+8),398+Math.floor(i/C)*68,W,60));
+ $("bag").setAttribute("viewBox",`0 0 440 ${B+10}`);
+ $("bag").innerHTML=`<ellipse cx="220" cy="${B}" rx="205" ry="9" fill="#0003"/><path d="M178 44V26q0-18 42-18t42 18v18" fill="none" stroke="#0a2b23" stroke-width="13"/><rect x="16" y="180" width="96" height="172" rx="20" fill="#0d372d"/><rect x="328" y="180" width="60" height="172" rx="20" fill="#0a2b23"/><clipPath id="kb"><path d="M98 120q0-84 122-84t122 84v216q0 32-32 32H130q-32 0-32-32z"/></clipPath><path d="M98 120q0-84 122-84t122 84v216q0 32-32 32H130q-32 0-32-32z" fill="#17594a"/><path clip-path="url(#kb)" d="M322 30h20v306q0 32-32 32h-26q38-8 38-50z" fill="#0f4337"/><path d="M126 82q22-28 94-28t94 28" fill="none" stroke="#dfe7e2" stroke-width="7" stroke-linecap="round"/><rect x="342" y="204" width="34" height="112" rx="11" fill="#bfe3ef"/><rect x="349" y="192" width="20" height="15" rx="4" fill="#f4efe2"/><rect x="342" y="246" width="34" height="28" fill="#4a9dba"/><path d="M40 386h360v${B-406}q0 10-10 10H50q-10 0-10-10z" fill="#8a5a34"/><rect x="34" y="380" width="372" height="13" rx="4" fill="#b27a4a"/>`+o;
+}
+function draw(){
+ late=false;const gs=groups(),all=gs.flatMap(g=>items(g)),n=all.filter(i=>i.done).length,left=all.filter(i=>i.p&&!i.done);
+ for(const z of[0,1]){
+  $("z"+z).innerHTML=gs.filter(g=>(g.z||0)===z).map(g=>{const a=items(g),k=a.filter(i=>i.done).length,full=a.length&&k===a.length,v=a.filter(i=>F==="all"||!i.done&&(F==="left"||i.p));return`<section class="g${full?" full":""}" id="g-${esc(g.id)}"><h3>${esc(g.t)}<span>${full?"다 챙김":`${k}/${a.length}`}</span><button type="button" class="del" data-x="g:${esc(g.id)}" aria-label="${esc(g.t)} 칸 삭제">칸 삭제</button></h3>${v.map(row).join("")||`<p class="none">${!a.length?"아직 비어 있습니다.":F==="buy"?"여기서 더 살 것은 없습니다.":"이 칸은 다 챙겼습니다."}</p>`}${adder(g.id)}</section>`}).join("");
+  $("n"+z).className="zone";$("n"+z).style.padding=0;$("n"+z).innerHTML=adder("zone"+z,1)}
+ $("pc").textContent=(all.length?Math.floor(n/all.length*100):0)+"%";$("ct").textContent=`${all.length}가지 중 ${n}가지 챙김`;
+ $("won").textContent=left.length?`남은 살 것 약 ${won(left.reduce((s,i)=>s+i.p,0))}원`:"가격을 적은 것은 모두 준비됨";
+ const c=at("e:checked").v;if(c){const[y,m,d]=c.split("-").map(Number),x=new Date(y,m+5,1);x.setDate(Math.min(d,new Date(y,m+6,0).getDate()));$("cd").textContent=`마지막 점검 ${y}년 ${m}월 ${d}일. 다음 점검은 ${x.getFullYear()}년 ${x.getMonth()+1}월 ${x.getDate()}일입니다.${x<=new Date()?" 점검할 때가 됐습니다.":""}`}else $("cd").textContent="아직 점검한 날이 없습니다. 유통기한이 가까운 음식은 먹고 새로 채우고, 건전지와 보조배터리를 확인하세요.";
+ const gone=[...groups(1).map(g=>["g:"+g.id,g.t+" 칸"]),...gs.flatMap(g=>items(g,1).map(i=>["i:"+i.id,i.n]))];
+ $("gw").hidden=!gone.length;$("gl").innerHTML=gone.map(([k,t])=>`<li>${esc(t)}<button type="button" class="del" data-r="${esc(k)}">되살리기</button></li>`).join("");
+ bag(gs);
+}
+const typing=()=>["an","aq"].includes(document.activeElement&&document.activeElement.id);
+const show=()=>{if(typing())late=true;else draw()};
+document.addEventListener("focusout",()=>setTimeout(()=>{if(late&&!typing())draw()},400));
+const toast=(m,k)=>{undo=k;$("tm").textContent=m;$("toast").hidden=false;clearTimeout(tt);tt=setTimeout(()=>$("toast").hidden=true,8000)};
+document.addEventListener("change",e=>{const c=e.target.dataset.c;if(!c)return;put({["i:"+c]:{done:e.target.checked?1:0}});($("c-"+c)||document.querySelector("nav [aria-pressed=true]")).focus({preventScroll:true})});
+document.addEventListener("click",e=>{const{x,f,o,r}=e.target.dataset;
+ if(x){e.preventDefault();const k=x[0]==="g"?groups().find(g=>"g:"+g.id===x).t+" 칸을":groups().flatMap(g=>items(g)).find(i=>"i:"+i.id===x).n+" 준비물을";put({[x]:{x:1}});toast(k+" 지웠습니다",x)}
+ if(r)put({[r]:{x:0}});
+ if(o){ADD=o;draw();$("an").focus()}
+ if(f){F=f;document.querySelectorAll("[data-f]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===f));draw()}});
+document.addEventListener("submit",e=>{const a=e.target.dataset.a;if(!a)return;e.preventDefault();const n=$("an").value.trim();if(!n)return;const t=Date.now(),id="u"+t.toString(36)+Math.random().toString(36).slice(2,6).replace(/[^a-z0-9]/g,"");
+ if(a.startsWith("zone")){ADD=id;put({["g:"+id]:{t:n,z:+a.slice(4),at:t}})}else put({["i:"+id]:{g:a,n,q:$("aq").value.trim(),at:t}});
+ if($("an"))$("an").focus({preventScroll:!a.startsWith("zone")})});
+$("tb").onclick=()=>{if(undo)put({[undo]:{x:0}});undo=null;$("toast").hidden=true};
+$("ck").onclick=()=>{const d=new Date();put({"e:checked":{v:[d.getFullYear(),d.getMonth()+1,d.getDate()].join("-")}})};
+$("rs").onclick=()=>{$("dm").textContent="체크 표시를 모두 풀까요? 이 목록을 보는 모두에게 풀립니다.";$("dg").showModal()};
+$("dn").onclick=()=>$("dg").close();$("dy").onclick=()=>{$("dg").close();put(Object.fromEntries(groups().flatMap(g=>items(g)).filter(i=>i.done).map(i=>["i:"+i.id,{done:0}])))};
+say("load");draw();sync();
+setInterval(()=>{if(!document.hidden)sync()},15000);
+addEventListener("online",sync);document.addEventListener("visibilitychange",()=>{if(!document.hidden)sync()});
 if("serviceWorker"in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
 </script></body></html>
